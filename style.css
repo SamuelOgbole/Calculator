@@ -1,0 +1,16 @@
+*{box-sizing:border-box}
+:root{--bg:#0f1724;--panel:#0b1220;--accent:#00d4ff;--btn:#1e293b;--btn-op:#ff9f0a;--text:#e6eef8}
+html,body{height:100%}
+body{margin:0;display:flex;align-items:center;justify-content:center;background:linear-gradient(180deg,#071029 0%, #0b1220 100%);font-family:Inter,Segoe UI,Roboto,Arial,sans-serif;color:var(--text)}
+.calculator{width:360px;background:var(--panel);padding:20px;border-radius:12px;box-shadow:0 10px 30px rgba(2,6,23,.6)}
+.display{background:rgba(255,255,255,0.03);padding:14px;border-radius:8px;min-height:80px;margin-bottom:16px;display:flex;flex-direction:column;align-items:flex-end;justify-content:center}
+.previous-operand{color:rgba(230,238,248,.6);font-size:14px}
+.current-operand{font-size:32px;font-weight:600}
+.buttons{display:grid;grid-template-columns:repeat(4,1fr);grid-gap:10px}
+button{height:56px;border-radius:8px;border:0;background:var(--btn);color:var(--text);font-size:18px;cursor:pointer;box-shadow:0 4px 8px rgba(2,6,23,.4)}
+button:active{transform:translateY(1px)}
+button[data-operation]{background:linear-gradient(180deg,#ffb86b,#ff9f0a);color:#081018;font-weight:700}
+button[data-action="equals"]{background:linear-gradient(180deg,#00d4ff,#0099d6);color:#001217;font-weight:700}
+button[data-action="clear"],button[data-action="delete"],button[data-action="percent"]{background:rgba(255,255,255,0.03);color:var(--text);font-weight:600}
+.span-two{grid-column:span 2}
+@media (max-width:420px){.calculator{width:95vw}}
